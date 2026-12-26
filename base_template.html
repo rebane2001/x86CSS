@@ -1195,7 +1195,7 @@ SUB, ADD
 @function --D-SHL(--w <integer>) returns <integer> { result: --TARGET1(var(--w)); }
 
 @function --V-SHL(--w <integer>) returns <integer> {
-  result: if(style(--w:1):-100;else:--leftShift(var(--instArg1), var(--instArg2)));
+  result: if(style(--w:1):-100;else:calc(var(--instArg1) * pow(2, var(--instArg2))));
 }
 
 @function --D-SHR(--w <integer>) returns <integer> { result: --TARGET1(var(--w)); }
